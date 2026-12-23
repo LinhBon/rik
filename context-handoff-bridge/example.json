@@ -1,0 +1,11 @@
+{
+  "maxTokens": 4096,
+  "messages": [
+    { "role": "user", "content": "Create a Vietnamese gallery for the demo." },
+    { "role": "assistant", "content": "Added the gallery layout and keyboard navigation." },
+    { "role": "user", "content": "Use the label Ảnh mới for the newest photos." },
+    { "role": "assistant", "content": "Updated the label. The mobile layout is still untested." }
+  ],
+  "customNote": "All images are placeholders.",
+  "nextStepsOverride": "Verify keyboard navigation and test the gallery on mobile."
+}

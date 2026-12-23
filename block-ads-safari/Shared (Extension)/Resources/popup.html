@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Block Ads</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="p-wrap">
+        <header class="p-head">
+            <div>
+                <div class="p-title" aria-label="Block Ads">Bl<span class="p-od" aria-hidden="true"></span>ck Ads</div>
+                <div class="p-sub">Chặn quảng cáo với một chạm</div>
+            </div>
+            <div class="p-state" id="p-state"><i></i><span id="p-state-t">Đang bật</span></div>
+        </header>
+
+        <section class="p-card">
+            <label class="p-row">
+                <div>
+                    <span class="p-lbl">Chặn quảng cáo</span>
+                    <small>Xoá quảng cáo, tắt âm video/audio, chặn link vô hình</small>
+                </div>
+                <div class="p-sw"><input type="checkbox" id="sw-on" checked><div class="on">Bật</div><div class="off">Tắt</div><span></span></div>
+            </label>
+            <label class="p-row">
+                <div>
+                    <span class="p-lbl">Tự động chặn</span>
+                    <small>ads, popup, banner, float…</small>
+                </div>
+                <div class="p-sw"><input type="checkbox" id="sw-auto" checked><div class="on">Bật</div><div class="off">Tắt</div><span></span></div>
+            </label>
+            <label class="p-row">
+                <div>
+                    <span class="p-lbl">Chặn popup &amp; tab lạ</span>
+                    <small>Chặn lớp phủ, popup và tab tự mở</small>
+                </div>
+                <div class="p-sw"><input type="checkbox" id="sw-pop" checked><div class="on">Bật</div><div class="off">Tắt</div><span></span></div>
+            </label>
+            <label class="p-row">
+                <div>
+                    <span class="p-lbl">Chặn chuyển hướng ngoài</span>
+                    <small id="p-lnk-sub">Chặn tên miền lạ (tinyurl, bet, win…)</small>
+                </div>
+                <div class="p-sw"><input type="checkbox" id="sw-links" checked><div class="on">Bật</div><div class="off">Tắt</div><span></span></div>
+            </label>
+            <label class="p-row">
+                <div>
+                    <span class="p-lbl">Nhấn giữ xem phần tử</span>
+                    <small>Giữ 0,25s trên trang để xem &amp; ẩn phần tử</small>
+                </div>
+                <div class="p-sw"><input type="checkbox" id="sw-pick" checked><div class="on">Bật</div><div class="off">Tắt</div><span></span></div>
+            </label>
+        </section>
+
+        <section class="p-stats" id="p-stats">
+            <div class="p-stat">
+                <b id="st-glb">0</b>
+                <span>Luật mọi trang</span>
+            </div>
+            <div class="p-stat">
+                <b id="st-site">0</b>
+                <span id="st-site-lbl">Trang hiện tại</span>
+            </div>
+        </section>
+
+        <button class="p-btn" id="p-open-panel">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            <span>Mở bảng điều khiển trên trang</span>
+        </button>
+
+        <footer class="p-guide">
+            <div class="p-guide-title">Mẹo thao tác nhanh trên trang web:</div>
+            <ul>
+                <li><b>Chạm nhanh</b> chấm xanh góc trái dưới màn hình để Bật / Tắt.</li>
+                <li><b>Nhấn giữ 0.4s</b> vào chấm xanh để mở bảng điều khiển Block Ads.</li>
+                <li><b>Nhấn giữ 0.25s</b> vào bất kỳ quảng cáo nào để xem mã &amp; ẩn ngay.</li>
+            </ul>
+        </footer>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,983 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 110;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		38D6F6113084BFE200C0405C /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38D6F6103084BFE200C0405C /* AppDelegate.swift */; };
+		38D6F6133084BFE200C0405C /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38D6F6123084BFE200C0405C /* SceneDelegate.swift */; };
+		38D6F6163084BFE200C0405C /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 38D6F6143084BFE200C0405C /* LaunchScreen.storyboard */; };
+		38D6F6193084BFE200C0405C /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 38D6F6173084BFE200C0405C /* Main.storyboard */; };
+		38D6F6223084BFE200C0405C /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38D6F6213084BFE200C0405C /* AppDelegate.swift */; };
+		38D6F6253084BFE200C0405C /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 38D6F6233084BFE200C0405C /* Main.storyboard */; };
+		38D6F62C3084BFE200C0405C /* Block Ads Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 38D6F62B3084BFE200C0405C /* Block Ads Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		38D6F6363084BFE200C0405C /* Block Ads Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 38D6F6353084BFE200C0405C /* Block Ads Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		38D6F63B3084BFE200C0405C /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = 38D6F6003084BFDF00C0405C /* Main.html */; };
+		38D6F63C3084BFE200C0405C /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = 38D6F6003084BFDF00C0405C /* Main.html */; };
+		38D6F63F3084BFE200C0405C /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = 38D6F6033084BFDF00C0405C /* Style.css */; };
+		38D6F6403084BFE200C0405C /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = 38D6F6033084BFDF00C0405C /* Style.css */; };
+		38D6F6413084BFE200C0405C /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = 38D6F6043084BFDF00C0405C /* Script.js */; };
+		38D6F6423084BFE200C0405C /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = 38D6F6043084BFDF00C0405C /* Script.js */; };
+		38D6F6433084BFE200C0405C /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38D6F6053084BFDF00C0405C /* ViewController.swift */; };
+		38D6F6443084BFE200C0405C /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38D6F6053084BFDF00C0405C /* ViewController.swift */; };
+		38D6F6473084BFE200C0405C /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38D6F6083084BFE100C0405C /* SafariWebExtensionHandler.swift */; };
+		38D6F6483084BFE200C0405C /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38D6F6083084BFE100C0405C /* SafariWebExtensionHandler.swift */; };
+		38D6F6623084BFE200C0405C /* popup.js in Resources */ = {isa = PBXBuildFile; fileRef = 38D6F65A3084BFE200C0405C /* popup.js */; };
+		38D6F6633084BFE200C0405C /* page-shield.js in Resources */ = {isa = PBXBuildFile; fileRef = 38D6F65B3084BFE200C0405C /* page-shield.js */; };
+		38D6F6643084BFE200C0405C /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = 38D6F65C3084BFE200C0405C /* background.js */; };
+		38D6F6663084BFE200C0405C /* popup.html in Resources */ = {isa = PBXBuildFile; fileRef = 38D6F65E3084BFE200C0405C /* popup.html */; };
+		38D6F6673084BFE200C0405C /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 38D6F65F3084BFE200C0405C /* manifest.json */; };
+		38D6F6683084BFE200C0405C /* popup.css in Resources */ = {isa = PBXBuildFile; fileRef = 38D6F6603084BFE200C0405C /* popup.css */; };
+		38D6F6693084BFE200C0405C /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = 38D6F6613084BFE200C0405C /* content.js */; };
+		38D6F66A3084BFE200C0405C /* popup.js in Resources */ = {isa = PBXBuildFile; fileRef = 38D6F65A3084BFE200C0405C /* popup.js */; };
+		38D6F66B3084BFE200C0405C /* page-shield.js in Resources */ = {isa = PBXBuildFile; fileRef = 38D6F65B3084BFE200C0405C /* page-shield.js */; };
+		38D6F66C3084BFE200C0405C /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = 38D6F65C3084BFE200C0405C /* background.js */; };
+		38D6F66E3084BFE200C0405C /* popup.html in Resources */ = {isa = PBXBuildFile; fileRef = 38D6F65E3084BFE200C0405C /* popup.html */; };
+		38D6F66F3084BFE200C0405C /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 38D6F65F3084BFE200C0405C /* manifest.json */; };
+		38D6F6703084BFE200C0405C /* popup.css in Resources */ = {isa = PBXBuildFile; fileRef = 38D6F6603084BFE200C0405C /* popup.css */; };
+		38D6F6713084BFE200C0405C /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = 38D6F6613084BFE200C0405C /* content.js */; };
+		BA0000020000000000000001 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = BA0000010000000000000001 /* PrivacyInfo.xcprivacy */; };
+		BA0000020000000000000002 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = BA0000010000000000000001 /* PrivacyInfo.xcprivacy */; };
+		BA0000020000000000000003 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = BA0000010000000000000002 /* PrivacyInfo.xcprivacy */; };
+		BA0000020000000000000004 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = BA0000010000000000000002 /* PrivacyInfo.xcprivacy */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		38D6F62D3084BFE200C0405C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 38D6F5FA3084BFDE00C0405C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 38D6F62A3084BFE200C0405C;
+			remoteInfo = "Block Ads Extension (iOS)";
+		};
+		38D6F6373084BFE200C0405C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 38D6F5FA3084BFDE00C0405C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 38D6F6343084BFE200C0405C;
+			remoteInfo = "Block Ads Extension (macOS)";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		38D6F64E3084BFE200C0405C /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			dstPath = "";
+			dstSubfolder = PlugIns;
+			files = (
+				38D6F62C3084BFE200C0405C /* Block Ads Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+		};
+		38D6F6553084BFE200C0405C /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			dstPath = "";
+			dstSubfolder = PlugIns;
+			files = (
+				38D6F6363084BFE200C0405C /* Block Ads Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		38D6F6013084BFDF00C0405C /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
+		38D6F6033084BFDF00C0405C /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		38D6F6043084BFDF00C0405C /* Script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Script.js; sourceTree = "<group>"; };
+		38D6F6053084BFDF00C0405C /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		38D6F6083084BFE100C0405C /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		38D6F60D3084BFE200C0405C /* Block Ads.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Block Ads.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		38D6F6103084BFE200C0405C /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		38D6F6123084BFE200C0405C /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		38D6F6153084BFE200C0405C /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		38D6F6183084BFE200C0405C /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		38D6F61A3084BFE200C0405C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		38D6F61F3084BFE200C0405C /* Block Ads.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Block Ads.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		38D6F6213084BFE200C0405C /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		38D6F6243084BFE200C0405C /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		38D6F6263084BFE200C0405C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		38D6F62B3084BFE200C0405C /* Block Ads Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Block Ads Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		38D6F6303084BFE200C0405C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		38D6F6353084BFE200C0405C /* Block Ads Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Block Ads Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		38D6F63A3084BFE200C0405C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		38D6F65A3084BFE200C0405C /* popup.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = popup.js; path = Resources/popup.js; sourceTree = "<group>"; };
+		38D6F65B3084BFE200C0405C /* page-shield.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = "page-shield.js"; path = "Resources/page-shield.js"; sourceTree = "<group>"; };
+		38D6F65C3084BFE200C0405C /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = background.js; path = Resources/background.js; sourceTree = "<group>"; };
+		38D6F65E3084BFE200C0405C /* popup.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = popup.html; path = Resources/popup.html; sourceTree = "<group>"; };
+		38D6F65F3084BFE200C0405C /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = Resources/manifest.json; sourceTree = "<group>"; };
+		38D6F6603084BFE200C0405C /* popup.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; name = popup.css; path = Resources/popup.css; sourceTree = "<group>"; };
+		38D6F6613084BFE200C0405C /* content.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = content.js; path = Resources/content.js; sourceTree = "<group>"; };
+		BA0000010000000000000001 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		BA0000010000000000000002 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = Resources/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		38D6F60A3084BFE100C0405C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		38D6F61C3084BFE200C0405C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		38D6F6283084BFE200C0405C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		38D6F6323084BFE200C0405C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		38D6F5F93084BFDE00C0405C = {
+			isa = PBXGroup;
+			children = (
+				38D6F5FE3084BFDE00C0405C /* Shared (App) */,
+				38D6F6073084BFE100C0405C /* Shared (Extension) */,
+				38D6F60F3084BFE200C0405C /* iOS (App) */,
+				38D6F6203084BFE200C0405C /* macOS (App) */,
+				38D6F62F3084BFE200C0405C /* iOS (Extension) */,
+				38D6F6393084BFE200C0405C /* macOS (Extension) */,
+				38D6F60E3084BFE200C0405C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		38D6F5FE3084BFDE00C0405C /* Shared (App) */ = {
+			isa = PBXGroup;
+			children = (
+				38D6F6053084BFDF00C0405C /* ViewController.swift */,
+				38D6F5FF3084BFDF00C0405C /* Resources */,
+			);
+			path = "Shared (App)";
+			sourceTree = "<group>";
+		};
+		38D6F5FF3084BFDF00C0405C /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				BA0000010000000000000001 /* PrivacyInfo.xcprivacy */,
+				38D6F6003084BFDF00C0405C /* Main.html */,
+				38D6F6033084BFDF00C0405C /* Style.css */,
+				38D6F6043084BFDF00C0405C /* Script.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		38D6F6073084BFE100C0405C /* Shared (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				38D6F6593084BFE200C0405C /* Resources */,
+				38D6F6083084BFE100C0405C /* SafariWebExtensionHandler.swift */,
+			);
+			path = "Shared (Extension)";
+			sourceTree = "<group>";
+		};
+		38D6F60E3084BFE200C0405C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				38D6F60D3084BFE200C0405C /* Block Ads.app */,
+				38D6F61F3084BFE200C0405C /* Block Ads.app */,
+				38D6F62B3084BFE200C0405C /* Block Ads Extension.appex */,
+				38D6F6353084BFE200C0405C /* Block Ads Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		38D6F60F3084BFE200C0405C /* iOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				38D6F6103084BFE200C0405C /* AppDelegate.swift */,
+				38D6F6123084BFE200C0405C /* SceneDelegate.swift */,
+				38D6F6143084BFE200C0405C /* LaunchScreen.storyboard */,
+				38D6F6173084BFE200C0405C /* Main.storyboard */,
+				38D6F61A3084BFE200C0405C /* Info.plist */,
+			);
+			path = "iOS (App)";
+			sourceTree = "<group>";
+		};
+		38D6F6203084BFE200C0405C /* macOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				38D6F6213084BFE200C0405C /* AppDelegate.swift */,
+				38D6F6233084BFE200C0405C /* Main.storyboard */,
+				38D6F6263084BFE200C0405C /* Info.plist */,
+			);
+			path = "macOS (App)";
+			sourceTree = "<group>";
+		};
+		38D6F62F3084BFE200C0405C /* iOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				38D6F6303084BFE200C0405C /* Info.plist */,
+			);
+			path = "iOS (Extension)";
+			sourceTree = "<group>";
+		};
+		38D6F6393084BFE200C0405C /* macOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				38D6F63A3084BFE200C0405C /* Info.plist */,
+			);
+			path = "macOS (Extension)";
+			sourceTree = "<group>";
+		};
+		38D6F6593084BFE200C0405C /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				BA0000010000000000000002 /* PrivacyInfo.xcprivacy */,
+				38D6F65A3084BFE200C0405C /* popup.js */,
+				38D6F65B3084BFE200C0405C /* page-shield.js */,
+				38D6F65C3084BFE200C0405C /* background.js */,
+				38D6F65E3084BFE200C0405C /* popup.html */,
+				38D6F65F3084BFE200C0405C /* manifest.json */,
+				38D6F6603084BFE200C0405C /* popup.css */,
+				38D6F6613084BFE200C0405C /* content.js */,
+			);
+			name = Resources;
+			path = "Shared (Extension)";
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		38D6F60C3084BFE100C0405C /* Block Ads (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 38D6F64F3084BFE200C0405C /* Build configuration list for PBXNativeTarget "Block Ads (iOS)" */;
+			buildPhases = (
+				38D6F6093084BFE100C0405C /* Sources */,
+				38D6F60A3084BFE100C0405C /* Frameworks */,
+				38D6F60B3084BFE100C0405C /* Resources */,
+				38D6F64E3084BFE200C0405C /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				38D6F62E3084BFE200C0405C /* PBXTargetDependency */,
+			);
+			name = "Block Ads (iOS)";
+			productName = "Block Ads (iOS)";
+			productReference = 38D6F60D3084BFE200C0405C /* Block Ads.app */;
+			productType = "com.apple.product-type.application";
+		};
+		38D6F61E3084BFE200C0405C /* Block Ads (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 38D6F6563084BFE200C0405C /* Build configuration list for PBXNativeTarget "Block Ads (macOS)" */;
+			buildPhases = (
+				38D6F61B3084BFE200C0405C /* Sources */,
+				38D6F61C3084BFE200C0405C /* Frameworks */,
+				38D6F61D3084BFE200C0405C /* Resources */,
+				38D6F6553084BFE200C0405C /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				38D6F6383084BFE200C0405C /* PBXTargetDependency */,
+			);
+			name = "Block Ads (macOS)";
+			productName = "Block Ads (macOS)";
+			productReference = 38D6F61F3084BFE200C0405C /* Block Ads.app */;
+			productType = "com.apple.product-type.application";
+		};
+		38D6F62A3084BFE200C0405C /* Block Ads Extension (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 38D6F64B3084BFE200C0405C /* Build configuration list for PBXNativeTarget "Block Ads Extension (iOS)" */;
+			buildPhases = (
+				38D6F6273084BFE200C0405C /* Sources */,
+				38D6F6283084BFE200C0405C /* Frameworks */,
+				38D6F6293084BFE200C0405C /* Resources */,
+			);
+			buildRules = (
+			);
+			name = "Block Ads Extension (iOS)";
+			productName = "Block Ads Extension (iOS)";
+			productReference = 38D6F62B3084BFE200C0405C /* Block Ads Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		38D6F6343084BFE200C0405C /* Block Ads Extension (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 38D6F6523084BFE200C0405C /* Build configuration list for PBXNativeTarget "Block Ads Extension (macOS)" */;
+			buildPhases = (
+				38D6F6313084BFE200C0405C /* Sources */,
+				38D6F6323084BFE200C0405C /* Frameworks */,
+				38D6F6333084BFE200C0405C /* Resources */,
+			);
+			buildRules = (
+			);
+			name = "Block Ads Extension (macOS)";
+			productName = "Block Ads Extension (macOS)";
+			productReference = 38D6F6353084BFE200C0405C /* Block Ads Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		38D6F5FA3084BFDE00C0405C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					38D6F60C3084BFE100C0405C = {
+						CreatedOnToolsVersion = 27.0;
+						ProvisioningStyle = Automatic;
+					};
+					38D6F61E3084BFE200C0405C = {
+						CreatedOnToolsVersion = 27.0;
+						ProvisioningStyle = Automatic;
+					};
+					38D6F62A3084BFE200C0405C = {
+						CreatedOnToolsVersion = 27.0;
+						ProvisioningStyle = Automatic;
+					};
+					38D6F6343084BFE200C0405C = {
+						CreatedOnToolsVersion = 27.0;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 38D6F5FD3084BFDE00C0405C /* Build configuration list for PBXProject "Block Ads" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 38D6F5F93084BFDE00C0405C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 38D6F60E3084BFE200C0405C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				38D6F60C3084BFE100C0405C /* Block Ads (iOS) */,
+				38D6F61E3084BFE200C0405C /* Block Ads (macOS) */,
+				38D6F62A3084BFE200C0405C /* Block Ads Extension (iOS) */,
+				38D6F6343084BFE200C0405C /* Block Ads Extension (macOS) */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		38D6F60B3084BFE100C0405C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+				BA0000020000000000000001 /* PrivacyInfo.xcprivacy in Resources */,
+				38D6F6163084BFE200C0405C /* LaunchScreen.storyboard in Resources */,
+				38D6F63B3084BFE200C0405C /* Main.html in Resources */,
+				38D6F6413084BFE200C0405C /* Script.js in Resources */,
+				38D6F6193084BFE200C0405C /* Main.storyboard in Resources */,
+				38D6F63F3084BFE200C0405C /* Style.css in Resources */,
+			);
+		};
+		38D6F61D3084BFE200C0405C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+				BA0000020000000000000002 /* PrivacyInfo.xcprivacy in Resources */,
+				38D6F6403084BFE200C0405C /* Style.css in Resources */,
+				38D6F6253084BFE200C0405C /* Main.storyboard in Resources */,
+				38D6F6423084BFE200C0405C /* Script.js in Resources */,
+				38D6F63C3084BFE200C0405C /* Main.html in Resources */,
+			);
+		};
+		38D6F6293084BFE200C0405C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+				BA0000020000000000000003 /* PrivacyInfo.xcprivacy in Resources */,
+				38D6F6713084BFE200C0405C /* content.js in Resources */,
+				38D6F6703084BFE200C0405C /* popup.css in Resources */,
+				38D6F66E3084BFE200C0405C /* popup.html in Resources */,
+				38D6F66B3084BFE200C0405C /* page-shield.js in Resources */,
+				38D6F66C3084BFE200C0405C /* background.js in Resources */,
+				38D6F66F3084BFE200C0405C /* manifest.json in Resources */,
+				38D6F66A3084BFE200C0405C /* popup.js in Resources */,
+			);
+		};
+		38D6F6333084BFE200C0405C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+				BA0000020000000000000004 /* PrivacyInfo.xcprivacy in Resources */,
+				38D6F6693084BFE200C0405C /* content.js in Resources */,
+				38D6F6683084BFE200C0405C /* popup.css in Resources */,
+				38D6F6663084BFE200C0405C /* popup.html in Resources */,
+				38D6F6633084BFE200C0405C /* page-shield.js in Resources */,
+				38D6F6643084BFE200C0405C /* background.js in Resources */,
+				38D6F6673084BFE200C0405C /* manifest.json in Resources */,
+				38D6F6623084BFE200C0405C /* popup.js in Resources */,
+			);
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		38D6F6093084BFE100C0405C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+				38D6F6433084BFE200C0405C /* ViewController.swift in Sources */,
+				38D6F6113084BFE200C0405C /* AppDelegate.swift in Sources */,
+				38D6F6133084BFE200C0405C /* SceneDelegate.swift in Sources */,
+			);
+		};
+		38D6F61B3084BFE200C0405C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+				38D6F6443084BFE200C0405C /* ViewController.swift in Sources */,
+				38D6F6223084BFE200C0405C /* AppDelegate.swift in Sources */,
+			);
+		};
+		38D6F6273084BFE200C0405C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+				38D6F6473084BFE200C0405C /* SafariWebExtensionHandler.swift in Sources */,
+			);
+		};
+		38D6F6313084BFE200C0405C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+				38D6F6483084BFE200C0405C /* SafariWebExtensionHandler.swift in Sources */,
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		38D6F62E3084BFE200C0405C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 38D6F62A3084BFE200C0405C /* Block Ads Extension (iOS) */;
+			targetProxy = 38D6F62D3084BFE200C0405C /* PBXContainerItemProxy */;
+		};
+		38D6F6383084BFE200C0405C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 38D6F6343084BFE200C0405C /* Block Ads Extension (macOS) */;
+			targetProxy = 38D6F6373084BFE200C0405C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		38D6F6003084BFDF00C0405C /* Main.html */ = {
+			isa = PBXVariantGroup;
+			children = (
+				38D6F6013084BFDF00C0405C /* Base */,
+			);
+			name = Main.html;
+			sourceTree = "<group>";
+		};
+		38D6F6143084BFE200C0405C /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				38D6F6153084BFE200C0405C /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		38D6F6173084BFE200C0405C /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				38D6F6183084BFE200C0405C /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		38D6F6233084BFE200C0405C /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				38D6F6243084BFE200C0405C /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		38D6F6493084BFE200C0405C /* Debug configuration for PBXProject "Block Ads" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		38D6F64A3084BFE200C0405C /* Release configuration for PBXProject "Block Ads" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		38D6F64C3084BFE200C0405C /* Debug configuration for PBXNativeTarget "Block Ads Extension (iOS)" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "iOS (App)/BlockAds_iOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Block Ads Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BlockAds.Extension;
+				PRODUCT_NAME = "Block Ads Extension";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		38D6F64D3084BFE200C0405C /* Release configuration for PBXNativeTarget "Block Ads Extension (iOS)" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "iOS (App)/BlockAds_iOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Block Ads Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BlockAds.Extension;
+				PRODUCT_NAME = "Block Ads Extension";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		38D6F6503084BFE200C0405C /* Debug configuration for PBXNativeTarget "Block Ads (iOS)" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "iOS (App)/BlockAds_iOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Block Ads";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BlockAds;
+				PRODUCT_NAME = "Block Ads";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		38D6F6513084BFE200C0405C /* Release configuration for PBXNativeTarget "Block Ads (iOS)" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "iOS (App)/BlockAds_iOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Block Ads";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BlockAds;
+				PRODUCT_NAME = "Block Ads";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		38D6F6533084BFE200C0405C /* Debug configuration for PBXNativeTarget "Block Ads Extension (macOS)" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "macOS (App)/BlockAds_macOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Block Ads Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BlockAds.Extension;
+				PRODUCT_NAME = "Block Ads Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		38D6F6543084BFE200C0405C /* Release configuration for PBXNativeTarget "Block Ads Extension (macOS)" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "macOS (App)/BlockAds_macOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Block Ads Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BlockAds.Extension;
+				PRODUCT_NAME = "Block Ads Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		38D6F6573084BFE200C0405C /* Debug configuration for PBXNativeTarget "Block Ads (macOS)" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "macOS (App)/BlockAds_macOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Block Ads";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BlockAds;
+				PRODUCT_NAME = "Block Ads";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		38D6F6583084BFE200C0405C /* Release configuration for PBXNativeTarget "Block Ads (macOS)" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "macOS (App)/BlockAds_macOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Block Ads";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.BlockAds;
+				PRODUCT_NAME = "Block Ads";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		38D6F5FD3084BFDE00C0405C /* Build configuration list for PBXProject "Block Ads" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				38D6F6493084BFE200C0405C /* Debug configuration for PBXProject "Block Ads" */,
+				38D6F64A3084BFE200C0405C /* Release configuration for PBXProject "Block Ads" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		38D6F64B3084BFE200C0405C /* Build configuration list for PBXNativeTarget "Block Ads Extension (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				38D6F64C3084BFE200C0405C /* Debug configuration for PBXNativeTarget "Block Ads Extension (iOS)" */,
+				38D6F64D3084BFE200C0405C /* Release configuration for PBXNativeTarget "Block Ads Extension (iOS)" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		38D6F64F3084BFE200C0405C /* Build configuration list for PBXNativeTarget "Block Ads (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				38D6F6503084BFE200C0405C /* Debug configuration for PBXNativeTarget "Block Ads (iOS)" */,
+				38D6F6513084BFE200C0405C /* Release configuration for PBXNativeTarget "Block Ads (iOS)" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		38D6F6523084BFE200C0405C /* Build configuration list for PBXNativeTarget "Block Ads Extension (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				38D6F6533084BFE200C0405C /* Debug configuration for PBXNativeTarget "Block Ads Extension (macOS)" */,
+				38D6F6543084BFE200C0405C /* Release configuration for PBXNativeTarget "Block Ads Extension (macOS)" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		38D6F6563084BFE200C0405C /* Build configuration list for PBXNativeTarget "Block Ads (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				38D6F6573084BFE200C0405C /* Debug configuration for PBXNativeTarget "Block Ads (macOS)" */,
+				38D6F6583084BFE200C0405C /* Release configuration for PBXNativeTarget "Block Ads (macOS)" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 38D6F5FA3084BFDE00C0405C /* Project object */;
+	validationLevel = 1;
+}

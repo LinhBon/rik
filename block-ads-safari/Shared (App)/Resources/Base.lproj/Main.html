@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; base-uri 'none'; form-action 'none'">
+  <title>Block Ads</title>
+  <link rel="stylesheet" href="../Style.css">
+  <script src="../Script.js" defer></script>
+</head>
+<body class="platform-ios">
+  <div class="bg-glow" aria-hidden="true"></div>
+  <main class="app-container" id="app-container">
+    <header class="top-bar" id="top-bar">
+      <strong class="brand-title">Block Ads</strong>
+      <span class="sync-pill" id="sync-text" role="status"></span>
+    </header>
+    <section id="safari-setup-card" class="card safari-banner">
+      <div class="setup-hero">
+        <h1 class="setup-title">Thiết lập Safari</h1>
+        <p class="setup-subtitle platform-ios">Mở Cài đặt, tìm Safari và chọn Tiện ích mở rộng. Bật Block Ads rồi cấp quyền cho từng trang bạn muốn lọc.</p>
+        <p class="setup-subtitle platform-mac">Trong Safari, mở Cài đặt và chọn Tiện ích mở rộng. Bật Block Ads, sau đó chọn các trang được phép lọc.</p>
+        <button id="btn-open-mac-safari-prefs" class="platform-mac btn-primary-safari">Mở cài đặt Safari</button>
+        <button id="btn-mark-activated" class="btn-outline-sm"><span id="btn-mark-activated-text">Kiểm tra lại</span></button>
+      </div>
+      <div class="safari-banner-top">
+        <span id="safari-status-title" class="setup-subtitle"></span>
+        <button id="btn-review-guide" class="btn-outline-sm"><span id="btn-review-guide-text">Hướng dẫn</span></button>
+      </div>
+    </section>
+    <section class="power-section">
+      <div class="power-stage">
+        <span class="power-ring ring-1"></span><span class="power-ring ring-2"></span>
+        <button id="power-btn" class="power-btn" aria-label="Bật hoặc tắt chặn quảng cáo">
+          <svg aria-hidden="true" width="42" height="42" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24">
+            <path d="M12 2v10M6 5a9 9 0 1 0 12 0"/>
+          </svg>
+          <span class="power-btn-tag" id="power-tag"></span>
+        </button>
+      </div>
+      <h2 class="power-headline" id="power-headline"></h2>
+      <p class="power-caption" id="power-caption"></p>
+    </section>
+    <section class="card controls-card">
+      <div class="card-head-row"><h2>Bộ lọc</h2><span class="live-badge" id="active-count-badge"></span></div>
+      <div class="switch-list">
+        <label class="sw-row"><span class="sw-title">Chặn quảng cáo</span>
+          <span class="g-sw"><input id="sw-on" type="checkbox"><b class="on" aria-hidden="true">Bật</b><b class="off" aria-hidden="true">Tắt</b><span></span></span>
+        </label>
+        <label class="sw-row"><span class="sw-title">Tự nhận diện quảng cáo</span>
+          <span class="g-sw"><input id="sw-auto" type="checkbox"><b class="on" aria-hidden="true">Bật</b><b class="off" aria-hidden="true">Tắt</b><span></span></span>
+        </label>
+        <label class="sw-row"><span class="sw-title">Chặn cửa sổ tự bật</span>
+          <span class="g-sw"><input id="sw-pop" type="checkbox"><b class="on" aria-hidden="true">Bật</b><b class="off" aria-hidden="true">Tắt</b><span></span></span>
+        </label>
+        <label class="sw-row"><span class="sw-title">Chặn liên kết chuyển hướng</span>
+          <span class="g-sw"><input id="sw-links" type="checkbox"><b class="on" aria-hidden="true">Bật</b><b class="off" aria-hidden="true">Tắt</b><span></span></span>
+        </label>
+        <label class="sw-row"><span class="sw-title">Tìm phần tử bao quanh quảng cáo</span>
+          <span class="g-sw"><input id="sw-deep" type="checkbox"><b class="on" aria-hidden="true">Bật</b><b class="off" aria-hidden="true">Tắt</b><span></span></span>
+        </label>
+        <label class="sw-row"><span class="sw-title">Nhấn giữ để chọn phần tử</span>
+          <span class="g-sw"><input id="sw-pick" type="checkbox"><b class="on" aria-hidden="true">Bật</b><b class="off" aria-hidden="true">Tắt</b><span></span></span>
+        </label>
+      </div>
+    </section>
+    <section class="card rules-card">
+      <div class="card-head-row"><h2>Quy tắc chung</h2><span class="rule-counter"><b id="rule-total-count">0</b> quy tắc</span></div>
+      <div class="rule-tabs">
+        <button class="rule-tab" data-kind="sel">Phần tử</button>
+        <button class="rule-tab" data-kind="txt">Từ khóa</button>
+        <button class="rule-tab" data-kind="lnk">Liên kết</button>
+      </div>
+      <div class="rule-input-row">
+        <input type="text" id="rule-input" aria-label="Nội dung quy tắc" autocapitalize="none" autocomplete="off" spellcheck="false">
+        <button class="rule-add-btn" id="rule-add-btn">Thêm</button>
+      </div>
+      <p class="rule-feedback" id="rule-feedback" role="status"></p>
+      <div class="rule-chips" id="rule-chips"></div>
+      <p class="setup-subtitle">Trang web có thể đọc một số quy tắc đang áp dụng. Tránh nhập dữ liệu cá nhân, mật khẩu hoặc liên kết riêng tư.</p>
+    </section>
+    <footer class="app-footer" id="app-footer">Các quy tắc được lưu trên thiết bị này.</footer>
+  </main>
+</body>
+</html>

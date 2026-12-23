@@ -1,0 +1,30 @@
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+*.p12
+*.mobileprovision
+*.pem
+*.key
+*.cer
+*.provisionprofile
+.npmrc
+
+# Developer and build state
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+*.xcarchive/
+node_modules/
+dist/
+build/
+coverage/
+*.log
+
+# User documents and session exports
+*.docx
+*.pdf
+*.jsonl
+HANDOFF.md
+transcripts/
